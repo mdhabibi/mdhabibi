@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/mahdi-habibi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://mahdi-habibi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://silent-failures-site.vercel.app/"><img src="https://img.shields.io/badge/Newsletter-Silent%20Failures%20in%20AI-B31B1B?style=for-the-badge" alt="Silent Failures in AI newsletter"/></a>
   <a href="https://kaggle.com/mahdihabibi"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="https://medium.com/@mhabibi.ds"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://twitter.com/m_habibi36"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
